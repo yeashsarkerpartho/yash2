@@ -149,48 +149,6 @@
         "imdbRating": 4.0,
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://altbalaji-new.multitvsolution.com/obs/source/jpg/1061_674425bad10d8_360x540.jpg",
-        "premium": true,
-        "quality": "720p",
-        "releaseDate": "2024",
-        "resolution": "720p",
-        "seasons": [
-            {
-                "episodes": [
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/67592bfb4111ef66c2bb541a/1/1",
-                        "duration": "--:--",
-                        "episode_title": "E1",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://altbalaji-new.multitvsolution.com/obs/source/jpg/1061_674425bad10d8_360x540.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/67592bfb4111ef66c2bb541a/1/1",
-                        "view": 0
-                    }
-                ],
-                "season_title": "Season 1"
-            }
-        ],
-        "sliderStatus": "off",
-        "sliderUrl": "",
-        "status": "on",
-        "storyline": "",
-        "title": "Bully Aur Bulbul | SE1EP1 | S01 (2024)",
-        "triler": ""
-    },
-    {
-        "category": "Alt_balaji",
-        "director": "N/A",
-        "genre": [
-            "Unknown"
-        ],
-        "imdbRating": 4.0,
-        "imdbVotes": 0,
-        "language": "Unknown",
         "posterUrl": "https://altbalaji-new.multitvsolution.com/obs/source/jpg/1061_6704cd0aedcd1_360x540.jpg",
         "premium": true,
         "quality": "720p",
@@ -250,6 +208,48 @@
         "status": "on",
         "storyline": "",
         "title": "Band Darwaze Ke Piche-E02 (2024)",
+        "triler": ""
+    },
+    {
+        "category": "Alt_balaji",
+        "director": "N/A",
+        "genre": [
+            "Unknown"
+        ],
+        "imdbRating": 4.0,
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://altbalaji-new.multitvsolution.com/obs/source/jpg/1061_674425bad10d8_360x540.jpg",
+        "premium": true,
+        "quality": "720p",
+        "releaseDate": "2024",
+        "resolution": "720p",
+        "seasons": [
+            {
+                "episodes": [
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/67592bfb4111ef66c2bb541a/1/1",
+                        "duration": "--:--",
+                        "episode_title": "E1",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://altbalaji-new.multitvsolution.com/obs/source/jpg/1061_674425bad10d8_360x540.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/67592bfb4111ef66c2bb541a/1/1",
+                        "view": 0
+                    }
+                ],
+                "season_title": "Season 1"
+            }
+        ],
+        "sliderStatus": "off",
+        "sliderUrl": "",
+        "status": "on",
+        "storyline": "",
+        "title": "Bully Aur Bulbul | SE1EP1 | S01 (2024)",
         "triler": ""
     },
     {
@@ -767,90 +767,6 @@
         "genre": [
             "Unknown"
         ],
-        "imdbRating": 8.0,
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://mymoviebazar.net/api/upload 1/others/images/gallery/1705470623981.4385.Leaked.jpg",
-        "premium": true,
-        "quality": "720p",
-        "releaseDate": "2024",
-        "resolution": "720p",
-        "seasons": [
-            {
-                "episodes": [
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/65a76c0d5ba0ab593115a267/1/1",
-                        "duration": "--:--",
-                        "episode_title": "E1",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://mymoviebazar.net/api/upload 1/others/images/gallery/1705470623981.4385.Leaked.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/65a76c0d5ba0ab593115a267/1/1",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/65a76c0d5ba0ab593115a267/1/2",
-                        "duration": "--:--",
-                        "episode_title": "E2",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://mymoviebazar.net/api/upload 1/others/images/gallery/1705470623981.4385.Leaked.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/65a76c0d5ba0ab593115a267/1/2",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/65a76c0d5ba0ab593115a267/1/3",
-                        "duration": "--:--",
-                        "episode_title": "E3",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://mymoviebazar.net/api/upload 1/others/images/gallery/1705470623981.4385.Leaked.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/65a76c0d5ba0ab593115a267/1/3",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/65a76c0d5ba0ab593115a267/1/4",
-                        "duration": "--:--",
-                        "episode_title": "E4",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://mymoviebazar.net/api/upload 1/others/images/gallery/1705470623981.4385.Leaked.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/65a76c0d5ba0ab593115a267/1/4",
-                        "view": 0
-                    }
-                ],
-                "season_title": "Season 1"
-            }
-        ],
-        "sliderStatus": "off",
-        "sliderUrl": "",
-        "status": "on",
-        "storyline": "",
-        "title": "Leaked (2024)",
-        "triler": ""
-    },
-    {
-        "category": "Alt_balaji",
-        "director": "N/A",
-        "genre": [
-            "Unknown"
-        ],
         "imdbRating": 8.5,
         "imdbVotes": 0,
         "language": "Unknown",
@@ -1078,6 +994,90 @@
         "status": "on",
         "storyline": "undefined",
         "title": "Rangeen Kahaniyan-02 (2024)",
+        "triler": ""
+    },
+    {
+        "category": "Alt_balaji",
+        "director": "N/A",
+        "genre": [
+            "Unknown"
+        ],
+        "imdbRating": 8.0,
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://mymoviebazar.net/api/upload 1/others/images/gallery/1705470623981.4385.Leaked.jpg",
+        "premium": true,
+        "quality": "720p",
+        "releaseDate": "2024",
+        "resolution": "720p",
+        "seasons": [
+            {
+                "episodes": [
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/65a76c0d5ba0ab593115a267/1/1",
+                        "duration": "--:--",
+                        "episode_title": "E1",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://mymoviebazar.net/api/upload 1/others/images/gallery/1705470623981.4385.Leaked.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/65a76c0d5ba0ab593115a267/1/1",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/65a76c0d5ba0ab593115a267/1/2",
+                        "duration": "--:--",
+                        "episode_title": "E2",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://mymoviebazar.net/api/upload 1/others/images/gallery/1705470623981.4385.Leaked.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/65a76c0d5ba0ab593115a267/1/2",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/65a76c0d5ba0ab593115a267/1/3",
+                        "duration": "--:--",
+                        "episode_title": "E3",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://mymoviebazar.net/api/upload 1/others/images/gallery/1705470623981.4385.Leaked.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/65a76c0d5ba0ab593115a267/1/3",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/65a76c0d5ba0ab593115a267/1/4",
+                        "duration": "--:--",
+                        "episode_title": "E4",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://mymoviebazar.net/api/upload 1/others/images/gallery/1705470623981.4385.Leaked.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/65a76c0d5ba0ab593115a267/1/4",
+                        "view": 0
+                    }
+                ],
+                "season_title": "Season 1"
+            }
+        ],
+        "sliderStatus": "off",
+        "sliderUrl": "",
+        "status": "on",
+        "storyline": "",
+        "title": "Leaked (2024)",
         "triler": ""
     },
     {

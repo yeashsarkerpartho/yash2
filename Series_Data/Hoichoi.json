@@ -1,6 +1,118 @@
 [
     {
         "category": "Hoichoi",
+        "director": "N/A",
+        "genre": [
+            "Mystery"
+        ],
+        "imdbRating": 0.0,
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sWOgeRESScrewpSQxrNNeqHsYHR.jpg",
+        "premium": true,
+        "quality": "1080p",
+        "releaseDate": "2026",
+        "resolution": "1080p",
+        "seasons": [
+            {
+                "episodes": [
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6b017f50f554724658335a30/1/1",
+                        "duration": "--:--",
+                        "episode_title": "E1",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sWOgeRESScrewpSQxrNNeqHsYHR.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6b017f50f554724658335a30/1/1",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6b017f50f554724658335a30/1/2",
+                        "duration": "--:--",
+                        "episode_title": "E2",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sWOgeRESScrewpSQxrNNeqHsYHR.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6b017f50f554724658335a30/1/2",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6b017f50f554724658335a30/1/3",
+                        "duration": "--:--",
+                        "episode_title": "E3",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sWOgeRESScrewpSQxrNNeqHsYHR.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6b017f50f554724658335a30/1/3",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6b017f50f554724658335a30/1/4",
+                        "duration": "--:--",
+                        "episode_title": "E4",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sWOgeRESScrewpSQxrNNeqHsYHR.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6b017f50f554724658335a30/1/4",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6b017f50f554724658335a30/1/5",
+                        "duration": "--:--",
+                        "episode_title": "E5",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sWOgeRESScrewpSQxrNNeqHsYHR.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6b017f50f554724658335a30/1/5",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6b017f50f554724658335a30/1/6",
+                        "duration": "--:--",
+                        "episode_title": "E6",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sWOgeRESScrewpSQxrNNeqHsYHR.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6b017f50f554724658335a30/1/6",
+                        "view": 0
+                    }
+                ],
+                "season_title": "Season 1"
+            }
+        ],
+        "sliderStatus": "off",
+        "sliderUrl": "",
+        "status": "on",
+        "storyline": "A new bride, a strange family belief and a secret that could change everything.",
+        "title": "Mangolik (2026)",
+        "triler": ""
+    },
+    {
+        "category": "Hoichoi",
         "director": "Sayantan Ghosal",
         "genre": [
             "Mystery"
@@ -932,146 +1044,6 @@
     },
     {
         "category": "Hoichoi",
-        "director": "N/A",
-        "genre": [
-            "Unknown"
-        ],
-        "imdbRating": 7.0,
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.hoichoicdn.com/unsafe/1098x1626-a64599a00412-40a0-937e-7bc9fd36eb70-Ajeya_3x4.webp",
-        "premium": true,
-        "quality": "1080p",
-        "releaseDate": "2026",
-        "resolution": "1080p",
-        "seasons": [
-            {
-                "episodes": [
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/1",
-                        "duration": "--:--",
-                        "episode_title": "E1",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.hoichoicdn.com/unsafe/1098x1626-a64599a00412-40a0-937e-7bc9fd36eb70-Ajeya_3x4.webp",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/1",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/2",
-                        "duration": "--:--",
-                        "episode_title": "E2",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.hoichoicdn.com/unsafe/1098x1626-a64599a00412-40a0-937e-7bc9fd36eb70-Ajeya_3x4.webp",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/2",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/3",
-                        "duration": "--:--",
-                        "episode_title": "E3",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.hoichoicdn.com/unsafe/1098x1626-a64599a00412-40a0-937e-7bc9fd36eb70-Ajeya_3x4.webp",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/3",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/4",
-                        "duration": "--:--",
-                        "episode_title": "E4",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.hoichoicdn.com/unsafe/1098x1626-a64599a00412-40a0-937e-7bc9fd36eb70-Ajeya_3x4.webp",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/4",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/5",
-                        "duration": "--:--",
-                        "episode_title": "E5",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.hoichoicdn.com/unsafe/1098x1626-a64599a00412-40a0-937e-7bc9fd36eb70-Ajeya_3x4.webp",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/5",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/6",
-                        "duration": "--:--",
-                        "episode_title": "E6",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.hoichoicdn.com/unsafe/1098x1626-a64599a00412-40a0-937e-7bc9fd36eb70-Ajeya_3x4.webp",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/6",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/7",
-                        "duration": "--:--",
-                        "episode_title": "E7",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.hoichoicdn.com/unsafe/1098x1626-a64599a00412-40a0-937e-7bc9fd36eb70-Ajeya_3x4.webp",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/7",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/8",
-                        "duration": "--:--",
-                        "episode_title": "E8",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.hoichoicdn.com/unsafe/1098x1626-a64599a00412-40a0-937e-7bc9fd36eb70-Ajeya_3x4.webp",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/8",
-                        "view": 0
-                    }
-                ],
-                "season_title": "Season 1"
-            }
-        ],
-        "sliderStatus": "off",
-        "sliderUrl": "",
-        "status": "on",
-        "storyline": "",
-        "title": "Ajeya: Special Task Force (2026)",
-        "triler": ""
-    },
-    {
-        "category": "Hoichoi",
         "director": "Sayantan Ghosal",
         "genre": [
             "Mystery"
@@ -1325,6 +1297,146 @@
         "status": "on",
         "storyline": "A serial killer is targetting the literary greats of Kolkata. Private 'defective' Gourab Sen, aka Gora, has a reputation as a serial killer specialist. No wonder it falls upon the eccentric detective to unmask the killer!",
         "title": "Gora (2022)",
+        "triler": ""
+    },
+    {
+        "category": "Hoichoi",
+        "director": "N/A",
+        "genre": [
+            "Unknown"
+        ],
+        "imdbRating": 7.0,
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.hoichoicdn.com/unsafe/1098x1626-a64599a00412-40a0-937e-7bc9fd36eb70-Ajeya_3x4.webp",
+        "premium": true,
+        "quality": "1080p",
+        "releaseDate": "2026",
+        "resolution": "1080p",
+        "seasons": [
+            {
+                "episodes": [
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/1",
+                        "duration": "--:--",
+                        "episode_title": "E1",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.hoichoicdn.com/unsafe/1098x1626-a64599a00412-40a0-937e-7bc9fd36eb70-Ajeya_3x4.webp",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/1",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/2",
+                        "duration": "--:--",
+                        "episode_title": "E2",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.hoichoicdn.com/unsafe/1098x1626-a64599a00412-40a0-937e-7bc9fd36eb70-Ajeya_3x4.webp",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/2",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/3",
+                        "duration": "--:--",
+                        "episode_title": "E3",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.hoichoicdn.com/unsafe/1098x1626-a64599a00412-40a0-937e-7bc9fd36eb70-Ajeya_3x4.webp",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/3",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/4",
+                        "duration": "--:--",
+                        "episode_title": "E4",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.hoichoicdn.com/unsafe/1098x1626-a64599a00412-40a0-937e-7bc9fd36eb70-Ajeya_3x4.webp",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/4",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/5",
+                        "duration": "--:--",
+                        "episode_title": "E5",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.hoichoicdn.com/unsafe/1098x1626-a64599a00412-40a0-937e-7bc9fd36eb70-Ajeya_3x4.webp",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/5",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/6",
+                        "duration": "--:--",
+                        "episode_title": "E6",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.hoichoicdn.com/unsafe/1098x1626-a64599a00412-40a0-937e-7bc9fd36eb70-Ajeya_3x4.webp",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/6",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/7",
+                        "duration": "--:--",
+                        "episode_title": "E7",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.hoichoicdn.com/unsafe/1098x1626-a64599a00412-40a0-937e-7bc9fd36eb70-Ajeya_3x4.webp",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/7",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/8",
+                        "duration": "--:--",
+                        "episode_title": "E8",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.hoichoicdn.com/unsafe/1098x1626-a64599a00412-40a0-937e-7bc9fd36eb70-Ajeya_3x4.webp",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6a8846bd31ff06a58733b0bc/1/8",
+                        "view": 0
+                    }
+                ],
+                "season_title": "Season 1"
+            }
+        ],
+        "sliderStatus": "off",
+        "sliderUrl": "",
+        "status": "on",
+        "storyline": "",
+        "title": "Ajeya: Special Task Force (2026)",
         "triler": ""
     },
     {
@@ -4709,14 +4821,14 @@
     },
     {
         "category": "Hoichoi",
-        "director": "Anam Biswas",
+        "director": "N/A",
         "genre": [
-            "Crime"
+            "Unknown"
         ],
         "imdbRating": 0.0,
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lGMZdYkVS6hgQqE5pLp5NyVuydP.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9vwAuVFw2x9UJF8RvBDZXywkbQ4.jpg",
         "premium": true,
         "quality": "HD",
         "releaseDate": "2024",
@@ -4726,7 +4838,7 @@
                 "episodes": [
                     {
                         "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6755618ea6f679272b2d8891/1/1",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6755600d1bd06316f74b6a8d/1/1",
                         "duration": "--:--",
                         "episode_title": "E1",
                         "headers": {
@@ -4734,8 +4846,8 @@
                             "Origin": "",
                             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
                         },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lGMZdYkVS6hgQqE5pLp5NyVuydP.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6755618ea6f679272b2d8891/1/1",
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9vwAuVFw2x9UJF8RvBDZXywkbQ4.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6755600d1bd06316f74b6a8d/1/1",
                         "view": 0
                     }
                 ],
@@ -4745,8 +4857,8 @@
         "sliderStatus": "off",
         "sliderUrl": "",
         "status": "on",
-        "storyline": "A local goon in Barisal vows to his expecting wife to abandon his life of crime. However, fate deals a cruel blow as he finds himself falsely implicated in a high-profile murder and is forced to be on the run with his wife, as the law and an unknown nemesis close in on them!",
-        "title": "Rongila Kitab | SE1EP1 | S01 (2024)",
+        "storyline": "In the mystical realm of gods and demons, Mahamaya, the divine feminine, emerges to restore balance, confronting ancient evils with her many forms and boundless power. From showcasing Sati's sacrifice to Shiv’s fury, this series celebrates the Aadishakti's power, showing that without her, life ceases to exist.",
+        "title": "Mohishashur Mordini | SE1EP1 | S01 (2024)",
         "triler": ""
     },
     {
@@ -4793,90 +4905,6 @@
     },
     {
         "category": "Hoichoi",
-        "director": "N/A",
-        "genre": [
-            "Unknown"
-        ],
-        "imdbRating": 0.0,
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9vwAuVFw2x9UJF8RvBDZXywkbQ4.jpg",
-        "premium": true,
-        "quality": "HD",
-        "releaseDate": "2024",
-        "resolution": "1080p",
-        "seasons": [
-            {
-                "episodes": [
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6755600d1bd06316f74b6a8d/1/1",
-                        "duration": "--:--",
-                        "episode_title": "E1",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9vwAuVFw2x9UJF8RvBDZXywkbQ4.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6755600d1bd06316f74b6a8d/1/1",
-                        "view": 0
-                    }
-                ],
-                "season_title": "Season 1"
-            }
-        ],
-        "sliderStatus": "off",
-        "sliderUrl": "",
-        "status": "on",
-        "storyline": "In the mystical realm of gods and demons, Mahamaya, the divine feminine, emerges to restore balance, confronting ancient evils with her many forms and boundless power. From showcasing Sati's sacrifice to Shiv’s fury, this series celebrates the Aadishakti's power, showing that without her, life ceases to exist.",
-        "title": "Mohishashur Mordini | SE1EP1 | S01 (2024)",
-        "triler": ""
-    },
-    {
-        "category": "Hoichoi",
-        "director": "Shihab Shaheen",
-        "genre": [
-            "Unknown"
-        ],
-        "imdbRating": 0.0,
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/unTOmIagT9Np4BkXUOrqjZCintN.jpg",
-        "premium": true,
-        "quality": "HD",
-        "releaseDate": "2024",
-        "resolution": "1080p",
-        "seasons": [
-            {
-                "episodes": [
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/67555feda8919c414d66e5a4/1/1",
-                        "duration": "--:--",
-                        "episode_title": "E1",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/unTOmIagT9Np4BkXUOrqjZCintN.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/67555feda8919c414d66e5a4/1/1",
-                        "view": 0
-                    }
-                ],
-                "season_title": "Season 1"
-            }
-        ],
-        "sliderStatus": "off",
-        "sliderUrl": "",
-        "status": "on",
-        "storyline": "Mamun, the prime suspect in a double murder, faces off with a serial killer and the system to which he has dedicated his life, while the clock keeps ticking on his quest to prove his innocence.",
-        "title": "Golam Mamun | SE1EP1 | S01 (2024)",
-        "triler": ""
-    },
-    {
-        "category": "Hoichoi",
         "director": "Sauvik Kundu",
         "genre": [
             "Unknown"
@@ -4919,6 +4947,48 @@
     },
     {
         "category": "Hoichoi",
+        "director": "Anam Biswas",
+        "genre": [
+            "Crime"
+        ],
+        "imdbRating": 0.0,
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lGMZdYkVS6hgQqE5pLp5NyVuydP.jpg",
+        "premium": true,
+        "quality": "HD",
+        "releaseDate": "2024",
+        "resolution": "1080p",
+        "seasons": [
+            {
+                "episodes": [
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6755618ea6f679272b2d8891/1/1",
+                        "duration": "--:--",
+                        "episode_title": "E1",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lGMZdYkVS6hgQqE5pLp5NyVuydP.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6755618ea6f679272b2d8891/1/1",
+                        "view": 0
+                    }
+                ],
+                "season_title": "Season 1"
+            }
+        ],
+        "sliderStatus": "off",
+        "sliderUrl": "",
+        "status": "on",
+        "storyline": "A local goon in Barisal vows to his expecting wife to abandon his life of crime. However, fate deals a cruel blow as he finds himself falsely implicated in a high-profile murder and is forced to be on the run with his wife, as the law and an unknown nemesis close in on them!",
+        "title": "Rongila Kitab | SE1EP1 | S01 (2024)",
+        "triler": ""
+    },
+    {
+        "category": "Hoichoi",
         "director": "N/A",
         "genre": [
             "Drama"
@@ -4957,6 +5027,48 @@
         "status": "on",
         "storyline": "Aupala, an actress in her late 20s, wants to leave her acting job and wants a life free from the constraints of the limelight. Trapped in a disorienting maze, Aupala grapples with her sense of self, she tries to make sense of the situation but fails. How will she get away?",
         "title": "Boka Bakshote Bondi | SE1EP1 | S01 (2024)",
+        "triler": ""
+    },
+    {
+        "category": "Hoichoi",
+        "director": "Shihab Shaheen",
+        "genre": [
+            "Unknown"
+        ],
+        "imdbRating": 0.0,
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/unTOmIagT9Np4BkXUOrqjZCintN.jpg",
+        "premium": true,
+        "quality": "HD",
+        "releaseDate": "2024",
+        "resolution": "1080p",
+        "seasons": [
+            {
+                "episodes": [
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/67555feda8919c414d66e5a4/1/1",
+                        "duration": "--:--",
+                        "episode_title": "E1",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/unTOmIagT9Np4BkXUOrqjZCintN.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/67555feda8919c414d66e5a4/1/1",
+                        "view": 0
+                    }
+                ],
+                "season_title": "Season 1"
+            }
+        ],
+        "sliderStatus": "off",
+        "sliderUrl": "",
+        "status": "on",
+        "storyline": "Mamun, the prime suspect in a double murder, faces off with a serial killer and the system to which he has dedicated his life, while the clock keeps ticking on his quest to prove his innocence.",
+        "title": "Golam Mamun | SE1EP1 | S01 (2024)",
         "triler": ""
     },
     {
