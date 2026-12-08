@@ -16129,147 +16129,6 @@
     },
     {
         "category": "English",
-        "director": "N/A",
-        "genre": [
-            "Drama",
-            "War & Politics"
-        ],
-        "imdbRating": 7.0,
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bupspqPBgjfYJ5bp3tZstceaHgn.jpg",
-        "premium": true,
-        "quality": "720p",
-        "releaseDate": "2012",
-        "resolution": "720p",
-        "seasons": [
-            {
-                "episodes": [
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/1",
-                        "duration": "--:--",
-                        "episode_title": "E1",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bupspqPBgjfYJ5bp3tZstceaHgn.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/1",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/2",
-                        "duration": "--:--",
-                        "episode_title": "E2",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bupspqPBgjfYJ5bp3tZstceaHgn.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/2",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/3",
-                        "duration": "--:--",
-                        "episode_title": "E3",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bupspqPBgjfYJ5bp3tZstceaHgn.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/3",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/4",
-                        "duration": "--:--",
-                        "episode_title": "E4",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bupspqPBgjfYJ5bp3tZstceaHgn.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/4",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/5",
-                        "duration": "--:--",
-                        "episode_title": "E5",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bupspqPBgjfYJ5bp3tZstceaHgn.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/5",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/6",
-                        "duration": "--:--",
-                        "episode_title": "E6",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bupspqPBgjfYJ5bp3tZstceaHgn.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/6",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/7",
-                        "duration": "--:--",
-                        "episode_title": "E7",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bupspqPBgjfYJ5bp3tZstceaHgn.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/7",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/8",
-                        "duration": "--:--",
-                        "episode_title": "E8",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bupspqPBgjfYJ5bp3tZstceaHgn.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/8",
-                        "view": 0
-                    }
-                ],
-                "season_title": "Season 1"
-            }
-        ],
-        "sliderStatus": "off",
-        "sliderUrl": "",
-        "status": "on",
-        "storyline": "",
-        "title": "Snipers Love Under The Gun (2012)",
-        "triler": ""
-    },
-    {
-        "category": "English",
         "director": "Simon Burke",
         "genre": [
             "Drama"
@@ -16523,6 +16382,147 @@
         "status": "on",
         "storyline": "The extraordinary rise of Livia Drusilla, who overcame adversity to become the most powerful woman in the world. Follow Livia’s journey from a naïve young girl whose world crumbles in the wake of Julius Caesar’s assassination, to Rome’s most powerful and influential Empress.",
         "title": "Domina (2021)",
+        "triler": ""
+    },
+    {
+        "category": "English",
+        "director": "N/A",
+        "genre": [
+            "Drama",
+            "War & Politics"
+        ],
+        "imdbRating": 7.0,
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bupspqPBgjfYJ5bp3tZstceaHgn.jpg",
+        "premium": true,
+        "quality": "720p",
+        "releaseDate": "2012",
+        "resolution": "720p",
+        "seasons": [
+            {
+                "episodes": [
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/1",
+                        "duration": "--:--",
+                        "episode_title": "E1",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bupspqPBgjfYJ5bp3tZstceaHgn.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/1",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/2",
+                        "duration": "--:--",
+                        "episode_title": "E2",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bupspqPBgjfYJ5bp3tZstceaHgn.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/2",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/3",
+                        "duration": "--:--",
+                        "episode_title": "E3",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bupspqPBgjfYJ5bp3tZstceaHgn.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/3",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/4",
+                        "duration": "--:--",
+                        "episode_title": "E4",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bupspqPBgjfYJ5bp3tZstceaHgn.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/4",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/5",
+                        "duration": "--:--",
+                        "episode_title": "E5",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bupspqPBgjfYJ5bp3tZstceaHgn.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/5",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/6",
+                        "duration": "--:--",
+                        "episode_title": "E6",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bupspqPBgjfYJ5bp3tZstceaHgn.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/6",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/7",
+                        "duration": "--:--",
+                        "episode_title": "E7",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bupspqPBgjfYJ5bp3tZstceaHgn.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/7",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/8",
+                        "duration": "--:--",
+                        "episode_title": "E8",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bupspqPBgjfYJ5bp3tZstceaHgn.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64dd3579eb349690c801f88e/1/8",
+                        "view": 0
+                    }
+                ],
+                "season_title": "Season 1"
+            }
+        ],
+        "sliderStatus": "off",
+        "sliderUrl": "",
+        "status": "on",
+        "storyline": "",
+        "title": "Snipers Love Under The Gun (2012)",
         "triler": ""
     },
     {
@@ -17221,6 +17221,132 @@
     },
     {
         "category": "English",
+        "director": "N/A",
+        "genre": [
+            "Drama"
+        ],
+        "imdbRating": 10.0,
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/alInNt9xbSPTI2YWYMQB78P1E7G.jpg",
+        "premium": true,
+        "quality": "1080p",
+        "releaseDate": "2023",
+        "resolution": "1080p",
+        "seasons": [
+            {
+                "episodes": [
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/1",
+                        "duration": "--:--",
+                        "episode_title": "E1",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/alInNt9xbSPTI2YWYMQB78P1E7G.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/1",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/2",
+                        "duration": "--:--",
+                        "episode_title": "E2",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/alInNt9xbSPTI2YWYMQB78P1E7G.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/2",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/3",
+                        "duration": "--:--",
+                        "episode_title": "E3",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/alInNt9xbSPTI2YWYMQB78P1E7G.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/3",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/4",
+                        "duration": "--:--",
+                        "episode_title": "E4",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/alInNt9xbSPTI2YWYMQB78P1E7G.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/4",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/5",
+                        "duration": "--:--",
+                        "episode_title": "E5",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/alInNt9xbSPTI2YWYMQB78P1E7G.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/5",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/6",
+                        "duration": "--:--",
+                        "episode_title": "E6",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/alInNt9xbSPTI2YWYMQB78P1E7G.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/6",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/7",
+                        "duration": "--:--",
+                        "episode_title": "E7",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/alInNt9xbSPTI2YWYMQB78P1E7G.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/7",
+                        "view": 0
+                    }
+                ],
+                "season_title": "Season 1"
+            }
+        ],
+        "sliderStatus": "off",
+        "sliderUrl": "",
+        "status": "on",
+        "storyline": "When Flight KA29 is hijacked during its seven-hour journey from Dubai to London, Sam Nelson—an accomplished corporate negotiator—tries using his professional skills to save everyone on board. Will this high-risk strategy be his undoing?",
+        "title": "Hijack (2023)",
+        "triler": ""
+    },
+    {
+        "category": "English",
         "director": "Karen Shakhnazarov",
         "genre": [
             "Drama"
@@ -17357,132 +17483,6 @@
         "status": "on",
         "storyline": "In late-19th-century Russian high society, St. Petersburg aristocrat Anna Karenina enters into a life-changing affair with the dashing Count Alexei Vronsky. An eight part adaptation of Leo Tolstoy's \"Anna Karenina\" from Vronsky's point of view.",
         "title": "Anna Karenina (2017)",
-        "triler": ""
-    },
-    {
-        "category": "English",
-        "director": "N/A",
-        "genre": [
-            "Drama"
-        ],
-        "imdbRating": 10.0,
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/alInNt9xbSPTI2YWYMQB78P1E7G.jpg",
-        "premium": true,
-        "quality": "1080p",
-        "releaseDate": "2023",
-        "resolution": "1080p",
-        "seasons": [
-            {
-                "episodes": [
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/1",
-                        "duration": "--:--",
-                        "episode_title": "E1",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/alInNt9xbSPTI2YWYMQB78P1E7G.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/1",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/2",
-                        "duration": "--:--",
-                        "episode_title": "E2",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/alInNt9xbSPTI2YWYMQB78P1E7G.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/2",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/3",
-                        "duration": "--:--",
-                        "episode_title": "E3",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/alInNt9xbSPTI2YWYMQB78P1E7G.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/3",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/4",
-                        "duration": "--:--",
-                        "episode_title": "E4",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/alInNt9xbSPTI2YWYMQB78P1E7G.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/4",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/5",
-                        "duration": "--:--",
-                        "episode_title": "E5",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/alInNt9xbSPTI2YWYMQB78P1E7G.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/5",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/6",
-                        "duration": "--:--",
-                        "episode_title": "E6",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/alInNt9xbSPTI2YWYMQB78P1E7G.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/6",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/7",
-                        "duration": "--:--",
-                        "episode_title": "E7",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/alInNt9xbSPTI2YWYMQB78P1E7G.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/649c48bae09a14ed94a9f7ca/1/7",
-                        "view": 0
-                    }
-                ],
-                "season_title": "Season 1"
-            }
-        ],
-        "sliderStatus": "off",
-        "sliderUrl": "",
-        "status": "on",
-        "storyline": "When Flight KA29 is hijacked during its seven-hour journey from Dubai to London, Sam Nelson—an accomplished corporate negotiator—tries using his professional skills to save everyone on board. Will this high-risk strategy be his undoing?",
-        "title": "Hijack (2023)",
         "triler": ""
     },
     {
@@ -23070,6 +23070,48 @@
     },
     {
         "category": "English",
+        "director": "N/A",
+        "genre": [
+            "Reality"
+        ],
+        "imdbRating": 0.0,
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rVlima84VaRJK9qc6EXRgNVwjqB.jpg",
+        "premium": true,
+        "quality": "1080p",
+        "releaseDate": "2023",
+        "resolution": "1080p",
+        "seasons": [
+            {
+                "episodes": [
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/648b720125bfb6e58470cc3d/1/1",
+                        "duration": "--:--",
+                        "episode_title": "E1",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rVlima84VaRJK9qc6EXRgNVwjqB.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/648b720125bfb6e58470cc3d/1/1",
+                        "view": 0
+                    }
+                ],
+                "season_title": "Season 1"
+            }
+        ],
+        "sliderStatus": "off",
+        "sliderUrl": "",
+        "status": "on",
+        "storyline": "Over the course of a few weeks, 10 divorced couples will stay in a tropical villa in Costa Rica to re-learn how to date and search for love amongst a group of other single divorcees — and that includes their ex. The group will participate in revealing relationship “EX-ercises” designed to help the singles form connections, make peace with their former partners, and finally get over the issues holding them back from dating.",
+        "title": "The Big D (2023)",
+        "triler": ""
+    },
+    {
+        "category": "English",
         "director": "Bert V. Royal",
         "genre": [
             "Drama",
@@ -23282,48 +23324,6 @@
         "status": "on",
         "storyline": "Taking place over three summers - 1993, 1994, 1995 - in a small Texas town, a beautiful popular teen, Kate, is abducted and, seemingly unrelated, a girl, Jeanette, goes from being a sweet, awkward outlier to the most popular girl in town and, by ’95, the most despised person in America.",
         "title": "Cruel Summer (2021)",
-        "triler": ""
-    },
-    {
-        "category": "English",
-        "director": "N/A",
-        "genre": [
-            "Reality"
-        ],
-        "imdbRating": 0.0,
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rVlima84VaRJK9qc6EXRgNVwjqB.jpg",
-        "premium": true,
-        "quality": "1080p",
-        "releaseDate": "2023",
-        "resolution": "1080p",
-        "seasons": [
-            {
-                "episodes": [
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/648b720125bfb6e58470cc3d/1/1",
-                        "duration": "--:--",
-                        "episode_title": "E1",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rVlima84VaRJK9qc6EXRgNVwjqB.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/648b720125bfb6e58470cc3d/1/1",
-                        "view": 0
-                    }
-                ],
-                "season_title": "Season 1"
-            }
-        ],
-        "sliderStatus": "off",
-        "sliderUrl": "",
-        "status": "on",
-        "storyline": "Over the course of a few weeks, 10 divorced couples will stay in a tropical villa in Costa Rica to re-learn how to date and search for love amongst a group of other single divorcees — and that includes their ex. The group will participate in revealing relationship “EX-ercises” designed to help the singles form connections, make peace with their former partners, and finally get over the issues holding them back from dating.",
-        "title": "The Big D (2023)",
         "triler": ""
     },
     {
@@ -25222,119 +25222,6 @@
     },
     {
         "category": "English",
-        "director": "Josh Singer, Laura Dave",
-        "genre": [
-            "Mystery",
-            "Drama"
-        ],
-        "imdbRating": 7.4,
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5PMTcUPpJs1yqhkfKZdZ56eRA1v.jpg",
-        "premium": true,
-        "quality": "1080p",
-        "releaseDate": "2023",
-        "resolution": "1080p",
-        "seasons": [
-            {
-                "episodes": [
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/1",
-                        "duration": "--:--",
-                        "episode_title": "E1",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5PMTcUPpJs1yqhkfKZdZ56eRA1v.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/1",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/2",
-                        "duration": "--:--",
-                        "episode_title": "E2",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5PMTcUPpJs1yqhkfKZdZ56eRA1v.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/2",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/3",
-                        "duration": "--:--",
-                        "episode_title": "E3",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5PMTcUPpJs1yqhkfKZdZ56eRA1v.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/3",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/4",
-                        "duration": "--:--",
-                        "episode_title": "E4",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5PMTcUPpJs1yqhkfKZdZ56eRA1v.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/4",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/5",
-                        "duration": "--:--",
-                        "episode_title": "E5",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5PMTcUPpJs1yqhkfKZdZ56eRA1v.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/5",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/6",
-                        "duration": "--:--",
-                        "episode_title": "E6",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5PMTcUPpJs1yqhkfKZdZ56eRA1v.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/6",
-                        "view": 0
-                    }
-                ],
-                "season_title": "Season 1"
-            }
-        ],
-        "sliderStatus": "off",
-        "sliderUrl": "",
-        "status": "on",
-        "storyline": "A woman must forge a relationship with her teenage stepdaughter in order to find her husband, who has mysteriously disappeared.",
-        "title": "The Last Thing He Told Me (2023)",
-        "triler": ""
-    },
-    {
-        "category": "English",
         "director": "Luke Watson, Barbara Eder, Philipp Stölzl",
         "genre": [
             "Drama",
@@ -25473,6 +25360,119 @@
         "status": "on",
         "storyline": "Mysterious events are piling up in the oceans around the world: whales destroy boats, deep-sea crabs attack beaches, mussels paralyze container ships. A previously unknown ice worm destabilizes continental slopes in the oceans and triggers tsunamis. A deadly pathogen is spreading from the coasts in drinking water. More and more people in the world are in mortal danger. On the feverish search for the causes of the mysterious phenomena, a small group of international scientists comes together and the previously unthinkable finally becomes a certainty. A previously unknown species exists in the sea and this swarm intelligence is attacking mankind. But hardly anyone believes the researchers. And so the group dares to go on a life-threatening mission on their own. The traces lead them with their research ship into the eternal ice of the Arctic Ocean. An ecological thriller based on the international bestselling novel by Frank Schätzing. The most expensive German TV production of all time.",
         "title": "The Swarm (2023)",
+        "triler": ""
+    },
+    {
+        "category": "English",
+        "director": "Josh Singer, Laura Dave",
+        "genre": [
+            "Mystery",
+            "Drama"
+        ],
+        "imdbRating": 7.4,
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5PMTcUPpJs1yqhkfKZdZ56eRA1v.jpg",
+        "premium": true,
+        "quality": "1080p",
+        "releaseDate": "2023",
+        "resolution": "1080p",
+        "seasons": [
+            {
+                "episodes": [
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/1",
+                        "duration": "--:--",
+                        "episode_title": "E1",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5PMTcUPpJs1yqhkfKZdZ56eRA1v.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/1",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/2",
+                        "duration": "--:--",
+                        "episode_title": "E2",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5PMTcUPpJs1yqhkfKZdZ56eRA1v.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/2",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/3",
+                        "duration": "--:--",
+                        "episode_title": "E3",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5PMTcUPpJs1yqhkfKZdZ56eRA1v.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/3",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/4",
+                        "duration": "--:--",
+                        "episode_title": "E4",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5PMTcUPpJs1yqhkfKZdZ56eRA1v.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/4",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/5",
+                        "duration": "--:--",
+                        "episode_title": "E5",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5PMTcUPpJs1yqhkfKZdZ56eRA1v.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/5",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/6",
+                        "duration": "--:--",
+                        "episode_title": "E6",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5PMTcUPpJs1yqhkfKZdZ56eRA1v.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64651c75be194c08408a8220/1/6",
+                        "view": 0
+                    }
+                ],
+                "season_title": "Season 1"
+            }
+        ],
+        "sliderStatus": "off",
+        "sliderUrl": "",
+        "status": "on",
+        "storyline": "A woman must forge a relationship with her teenage stepdaughter in order to find her husband, who has mysteriously disappeared.",
+        "title": "The Last Thing He Told Me (2023)",
         "triler": ""
     },
     {
@@ -25646,77 +25646,6 @@
     },
     {
         "category": "English",
-        "director": "N/A",
-        "genre": [
-            "Documentary",
-            "War & Politics"
-        ],
-        "imdbRating": 7.2,
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nzlh2iEf5DnjeyBMrXFl1Dhi18B.jpg",
-        "premium": true,
-        "quality": "1080p",
-        "releaseDate": "2022",
-        "resolution": "1080p",
-        "seasons": [
-            {
-                "episodes": [
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/645f34224081f84cb108c8c0/1/1",
-                        "duration": "--:--",
-                        "episode_title": "E1",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nzlh2iEf5DnjeyBMrXFl1Dhi18B.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/645f34224081f84cb108c8c0/1/1",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/645f34224081f84cb108c8c0/1/2",
-                        "duration": "--:--",
-                        "episode_title": "E2",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nzlh2iEf5DnjeyBMrXFl1Dhi18B.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/645f34224081f84cb108c8c0/1/2",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/645f34224081f84cb108c8c0/1/3",
-                        "duration": "--:--",
-                        "episode_title": "E3",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nzlh2iEf5DnjeyBMrXFl1Dhi18B.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/645f34224081f84cb108c8c0/1/3",
-                        "view": 0
-                    }
-                ],
-                "season_title": "Season 1"
-            }
-        ],
-        "sliderStatus": "off",
-        "sliderUrl": "",
-        "status": "on",
-        "storyline": "The true story of America's iconic 16th president as told by weaving together both scripted dramatizations of important moments in his life and commentary by authoritative historians and public figures.",
-        "title": "Abraham Lincoln (2022)",
-        "triler": ""
-    },
-    {
-        "category": "English",
         "director": "Josh Schwartz, Stephanie Savage",
         "genre": [
             "Drama",
@@ -25882,6 +25811,77 @@
         "status": "on",
         "storyline": "Explore the wide-ranging fallout succeeding the tragic events that took place in Waco, TX: the trials of the surviving members of the Branch Davidian sect and the rise of homegrown terrorist, Timothy McVeigh.",
         "title": "Waco: The Aftermath (2023)",
+        "triler": ""
+    },
+    {
+        "category": "English",
+        "director": "N/A",
+        "genre": [
+            "Documentary",
+            "War & Politics"
+        ],
+        "imdbRating": 7.2,
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nzlh2iEf5DnjeyBMrXFl1Dhi18B.jpg",
+        "premium": true,
+        "quality": "1080p",
+        "releaseDate": "2022",
+        "resolution": "1080p",
+        "seasons": [
+            {
+                "episodes": [
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/645f34224081f84cb108c8c0/1/1",
+                        "duration": "--:--",
+                        "episode_title": "E1",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nzlh2iEf5DnjeyBMrXFl1Dhi18B.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/645f34224081f84cb108c8c0/1/1",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/645f34224081f84cb108c8c0/1/2",
+                        "duration": "--:--",
+                        "episode_title": "E2",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nzlh2iEf5DnjeyBMrXFl1Dhi18B.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/645f34224081f84cb108c8c0/1/2",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/645f34224081f84cb108c8c0/1/3",
+                        "duration": "--:--",
+                        "episode_title": "E3",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nzlh2iEf5DnjeyBMrXFl1Dhi18B.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/645f34224081f84cb108c8c0/1/3",
+                        "view": 0
+                    }
+                ],
+                "season_title": "Season 1"
+            }
+        ],
+        "sliderStatus": "off",
+        "sliderUrl": "",
+        "status": "on",
+        "storyline": "The true story of America's iconic 16th president as told by weaving together both scripted dramatizations of important moments in his life and commentary by authoritative historians and public figures.",
+        "title": "Abraham Lincoln (2022)",
         "triler": ""
     },
     {
@@ -26622,146 +26622,6 @@
         "status": "on",
         "storyline": "Picking up just days after the “Power” finale, this sequel series follows Tariq navigating his new life, in which his desire to shed his father’s legacy comes up against the mounting pressure to save his family.",
         "title": "Power Book II: Ghost (2020)",
-        "triler": ""
-    },
-    {
-        "category": "English",
-        "director": "Glenn Ficarra, John Requa",
-        "genre": [
-            "Drama"
-        ],
-        "imdbRating": 3.5,
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zb5MArsrMxK4mSSLzUmbfcXAc60.jpg",
-        "premium": true,
-        "quality": "1080p",
-        "releaseDate": "2023",
-        "resolution": "1080p",
-        "seasons": [
-            {
-                "episodes": [
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/1",
-                        "duration": "--:--",
-                        "episode_title": "E1",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zb5MArsrMxK4mSSLzUmbfcXAc60.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/1",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/2",
-                        "duration": "--:--",
-                        "episode_title": "E2",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zb5MArsrMxK4mSSLzUmbfcXAc60.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/2",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/3",
-                        "duration": "--:--",
-                        "episode_title": "E3",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zb5MArsrMxK4mSSLzUmbfcXAc60.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/3",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/4",
-                        "duration": "--:--",
-                        "episode_title": "E4",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zb5MArsrMxK4mSSLzUmbfcXAc60.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/4",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/5",
-                        "duration": "--:--",
-                        "episode_title": "E5",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zb5MArsrMxK4mSSLzUmbfcXAc60.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/5",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/6",
-                        "duration": "--:--",
-                        "episode_title": "E6",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zb5MArsrMxK4mSSLzUmbfcXAc60.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/6",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/7",
-                        "duration": "--:--",
-                        "episode_title": "E7",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zb5MArsrMxK4mSSLzUmbfcXAc60.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/7",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/8",
-                        "duration": "--:--",
-                        "episode_title": "E8",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zb5MArsrMxK4mSSLzUmbfcXAc60.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/8",
-                        "view": 0
-                    }
-                ],
-                "season_title": "Season 1"
-            }
-        ],
-        "sliderStatus": "off",
-        "sliderUrl": "",
-        "status": "on",
-        "storyline": "Nothing is what it seems when John Weir, a master of deception in the world of corporate espionage, is framed for murder by powerful forces with the ability to influence and control populations.",
-        "title": "Rabbit Hole (2023)",
         "triler": ""
     },
     {
@@ -28018,6 +27878,146 @@
     },
     {
         "category": "English",
+        "director": "Glenn Ficarra, John Requa",
+        "genre": [
+            "Drama"
+        ],
+        "imdbRating": 3.5,
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zb5MArsrMxK4mSSLzUmbfcXAc60.jpg",
+        "premium": true,
+        "quality": "1080p",
+        "releaseDate": "2023",
+        "resolution": "1080p",
+        "seasons": [
+            {
+                "episodes": [
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/1",
+                        "duration": "--:--",
+                        "episode_title": "E1",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zb5MArsrMxK4mSSLzUmbfcXAc60.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/1",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/2",
+                        "duration": "--:--",
+                        "episode_title": "E2",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zb5MArsrMxK4mSSLzUmbfcXAc60.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/2",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/3",
+                        "duration": "--:--",
+                        "episode_title": "E3",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zb5MArsrMxK4mSSLzUmbfcXAc60.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/3",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/4",
+                        "duration": "--:--",
+                        "episode_title": "E4",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zb5MArsrMxK4mSSLzUmbfcXAc60.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/4",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/5",
+                        "duration": "--:--",
+                        "episode_title": "E5",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zb5MArsrMxK4mSSLzUmbfcXAc60.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/5",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/6",
+                        "duration": "--:--",
+                        "episode_title": "E6",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zb5MArsrMxK4mSSLzUmbfcXAc60.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/6",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/7",
+                        "duration": "--:--",
+                        "episode_title": "E7",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zb5MArsrMxK4mSSLzUmbfcXAc60.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/7",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/8",
+                        "duration": "--:--",
+                        "episode_title": "E8",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zb5MArsrMxK4mSSLzUmbfcXAc60.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64202293174fbb461bf75fc7/1/8",
+                        "view": 0
+                    }
+                ],
+                "season_title": "Season 1"
+            }
+        ],
+        "sliderStatus": "off",
+        "sliderUrl": "",
+        "status": "on",
+        "storyline": "Nothing is what it seems when John Weir, a master of deception in the world of corporate espionage, is framed for murder by powerful forces with the ability to influence and control populations.",
+        "title": "Rabbit Hole (2023)",
+        "triler": ""
+    },
+    {
+        "category": "English",
         "director": "Ali Afshar, Lauren Swickard",
         "genre": [
             "Drama"
@@ -28494,119 +28494,6 @@
     },
     {
         "category": "English",
-        "director": "Jason Woliner",
-        "genre": [
-            "Drama",
-            "Comedy"
-        ],
-        "imdbRating": 5.0,
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vD2fYs4RA65j1Et8B8JJMiLlngS.jpg",
-        "premium": true,
-        "quality": "1080p",
-        "releaseDate": "2023",
-        "resolution": "1080p",
-        "seasons": [
-            {
-                "episodes": [
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/1",
-                        "duration": "--:--",
-                        "episode_title": "E1",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vD2fYs4RA65j1Et8B8JJMiLlngS.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/1",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/2",
-                        "duration": "--:--",
-                        "episode_title": "E2",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vD2fYs4RA65j1Et8B8JJMiLlngS.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/2",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/3",
-                        "duration": "--:--",
-                        "episode_title": "E3",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vD2fYs4RA65j1Et8B8JJMiLlngS.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/3",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/4",
-                        "duration": "--:--",
-                        "episode_title": "E4",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vD2fYs4RA65j1Et8B8JJMiLlngS.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/4",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/5",
-                        "duration": "--:--",
-                        "episode_title": "E5",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vD2fYs4RA65j1Et8B8JJMiLlngS.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/5",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/6",
-                        "duration": "--:--",
-                        "episode_title": "E6",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vD2fYs4RA65j1Et8B8JJMiLlngS.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/6",
-                        "view": 0
-                    }
-                ],
-                "season_title": "Season 1"
-            }
-        ],
-        "sliderStatus": "off",
-        "sliderUrl": "",
-        "status": "on",
-        "storyline": "Paul T. Goldman's world is turned upside down when he finds out that his wife has been living a secret double life. His efforts to uncover the truth thrust him into a labyrinth of fraud, deception and criminality that transforms him, in his words, \"from wimp to warrior.\" Director Jason Woliner tries to keep the series he thought he was making from going off the rails as Goldman stars in reenactments, changes the script and challenges Woliner's vision.",
-        "title": "Paul T. Goldman (2023)",
-        "triler": ""
-    },
-    {
-        "category": "English",
         "director": "N/A",
         "genre": [
             "Drama"
@@ -28771,6 +28658,119 @@
         "status": "on",
         "storyline": "In 1936 Madrid, an idealistic doctor's life changes forever when he shelters a wounded spy and joins a decades-long fight against the spread of fascism.",
         "title": "The Patients of Dr. García (2023)",
+        "triler": ""
+    },
+    {
+        "category": "English",
+        "director": "Jason Woliner",
+        "genre": [
+            "Drama",
+            "Comedy"
+        ],
+        "imdbRating": 5.0,
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vD2fYs4RA65j1Et8B8JJMiLlngS.jpg",
+        "premium": true,
+        "quality": "1080p",
+        "releaseDate": "2023",
+        "resolution": "1080p",
+        "seasons": [
+            {
+                "episodes": [
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/1",
+                        "duration": "--:--",
+                        "episode_title": "E1",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vD2fYs4RA65j1Et8B8JJMiLlngS.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/1",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/2",
+                        "duration": "--:--",
+                        "episode_title": "E2",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vD2fYs4RA65j1Et8B8JJMiLlngS.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/2",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/3",
+                        "duration": "--:--",
+                        "episode_title": "E3",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vD2fYs4RA65j1Et8B8JJMiLlngS.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/3",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/4",
+                        "duration": "--:--",
+                        "episode_title": "E4",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vD2fYs4RA65j1Et8B8JJMiLlngS.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/4",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/5",
+                        "duration": "--:--",
+                        "episode_title": "E5",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vD2fYs4RA65j1Et8B8JJMiLlngS.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/5",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/6",
+                        "duration": "--:--",
+                        "episode_title": "E6",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vD2fYs4RA65j1Et8B8JJMiLlngS.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/644cea67f77449fb8412931f/1/6",
+                        "view": 0
+                    }
+                ],
+                "season_title": "Season 1"
+            }
+        ],
+        "sliderStatus": "off",
+        "sliderUrl": "",
+        "status": "on",
+        "storyline": "Paul T. Goldman's world is turned upside down when he finds out that his wife has been living a secret double life. His efforts to uncover the truth thrust him into a labyrinth of fraud, deception and criminality that transforms him, in his words, \"from wimp to warrior.\" Director Jason Woliner tries to keep the series he thought he was making from going off the rails as Goldman stars in reenactments, changes the script and challenges Woliner's vision.",
+        "title": "Paul T. Goldman (2023)",
         "triler": ""
     },
     {
@@ -30467,146 +30467,6 @@
     },
     {
         "category": "English",
-        "director": "N/A",
-        "genre": [
-            "Reality"
-        ],
-        "imdbRating": 5.0,
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kKbfqabw9WsxgG1zsE2PJuSMujx.jpg",
-        "premium": false,
-        "quality": "1080p",
-        "releaseDate": "2023",
-        "resolution": "1080p",
-        "seasons": [
-            {
-                "episodes": [
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/1",
-                        "duration": "--:--",
-                        "episode_title": "E1",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kKbfqabw9WsxgG1zsE2PJuSMujx.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/1",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/2",
-                        "duration": "--:--",
-                        "episode_title": "E2",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kKbfqabw9WsxgG1zsE2PJuSMujx.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/2",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/3",
-                        "duration": "--:--",
-                        "episode_title": "E3",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kKbfqabw9WsxgG1zsE2PJuSMujx.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/3",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/4",
-                        "duration": "--:--",
-                        "episode_title": "E4",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kKbfqabw9WsxgG1zsE2PJuSMujx.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/4",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/5",
-                        "duration": "--:--",
-                        "episode_title": "E5",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kKbfqabw9WsxgG1zsE2PJuSMujx.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/5",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/6",
-                        "duration": "--:--",
-                        "episode_title": "E6",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kKbfqabw9WsxgG1zsE2PJuSMujx.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/6",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/7",
-                        "duration": "--:--",
-                        "episode_title": "E7",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kKbfqabw9WsxgG1zsE2PJuSMujx.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/7",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/8",
-                        "duration": "--:--",
-                        "episode_title": "E8",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kKbfqabw9WsxgG1zsE2PJuSMujx.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/8",
-                        "view": 0
-                    }
-                ],
-                "season_title": "Season 1"
-            }
-        ],
-        "sliderStatus": "off",
-        "sliderUrl": "",
-        "status": "on",
-        "storyline": "Reese Witherspoon and Kacey Musgraves join Jimmie Allen, Mickey Guyton, and Orville Peck on a global search for country music’s next big star in a new kind of competition series.",
-        "title": "My Kind of Country (2023)",
-        "triler": ""
-    },
-    {
-        "category": "English",
         "director": "Loni Peristere, John Scott",
         "genre": [
             "Sci-Fi & Fantasy",
@@ -30918,6 +30778,146 @@
         "status": "on",
         "storyline": "A chronicle of the true top secret U.S. Air Force-sponsored investigations into UFO-related phenomena in the 1950s and ’60s, known as “Project Blue Book”.",
         "title": "Project Blue Book (2019)",
+        "triler": ""
+    },
+    {
+        "category": "English",
+        "director": "N/A",
+        "genre": [
+            "Reality"
+        ],
+        "imdbRating": 5.0,
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kKbfqabw9WsxgG1zsE2PJuSMujx.jpg",
+        "premium": false,
+        "quality": "1080p",
+        "releaseDate": "2023",
+        "resolution": "1080p",
+        "seasons": [
+            {
+                "episodes": [
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/1",
+                        "duration": "--:--",
+                        "episode_title": "E1",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kKbfqabw9WsxgG1zsE2PJuSMujx.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/1",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/2",
+                        "duration": "--:--",
+                        "episode_title": "E2",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kKbfqabw9WsxgG1zsE2PJuSMujx.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/2",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/3",
+                        "duration": "--:--",
+                        "episode_title": "E3",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kKbfqabw9WsxgG1zsE2PJuSMujx.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/3",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/4",
+                        "duration": "--:--",
+                        "episode_title": "E4",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kKbfqabw9WsxgG1zsE2PJuSMujx.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/4",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/5",
+                        "duration": "--:--",
+                        "episode_title": "E5",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kKbfqabw9WsxgG1zsE2PJuSMujx.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/5",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/6",
+                        "duration": "--:--",
+                        "episode_title": "E6",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kKbfqabw9WsxgG1zsE2PJuSMujx.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/6",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/7",
+                        "duration": "--:--",
+                        "episode_title": "E7",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kKbfqabw9WsxgG1zsE2PJuSMujx.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/7",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/8",
+                        "duration": "--:--",
+                        "episode_title": "E8",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kKbfqabw9WsxgG1zsE2PJuSMujx.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/643a821f8d88efc6aa047507/1/8",
+                        "view": 0
+                    }
+                ],
+                "season_title": "Season 1"
+            }
+        ],
+        "sliderStatus": "off",
+        "sliderUrl": "",
+        "status": "on",
+        "storyline": "Reese Witherspoon and Kacey Musgraves join Jimmie Allen, Mickey Guyton, and Orville Peck on a global search for country music’s next big star in a new kind of competition series.",
+        "title": "My Kind of Country (2023)",
         "triler": ""
     },
     {
@@ -32401,175 +32401,6 @@
     },
     {
         "category": "English",
-        "director": "Peter Filardi, Jason Filardi",
-        "genre": [
-            "Drama",
-            "Mystery"
-        ],
-        "imdbRating": 7.52,
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
-        "premium": true,
-        "quality": "1080p",
-        "releaseDate": "2021",
-        "resolution": "1080p",
-        "seasons": [
-            {
-                "episodes": [
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/1",
-                        "duration": "--:--",
-                        "episode_title": "E1",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/1",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/2",
-                        "duration": "--:--",
-                        "episode_title": "E2",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/2",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/3",
-                        "duration": "--:--",
-                        "episode_title": "E3",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/3",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/4",
-                        "duration": "--:--",
-                        "episode_title": "E4",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/4",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/5",
-                        "duration": "--:--",
-                        "episode_title": "E5",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/5",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/6",
-                        "duration": "--:--",
-                        "episode_title": "E6",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/6",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/7",
-                        "duration": "--:--",
-                        "episode_title": "E7",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/7",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/8",
-                        "duration": "--:--",
-                        "episode_title": "E8",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/8",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/9",
-                        "duration": "--:--",
-                        "episode_title": "E9",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/9",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/10",
-                        "duration": "--:--",
-                        "episode_title": "E10",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/10",
-                        "view": 0
-                    }
-                ],
-                "season_title": "Season 1"
-            }
-        ],
-        "sliderStatus": "off",
-        "sliderUrl": "",
-        "status": "on",
-        "storyline": "In the 1850s, Captain Charles Boone relocates his family of three children to his ancestral home in the small, seemingly sleepy town of Preacher’s Corners, Maine after his wife dies at sea. Charles will soon have to confront the secrets of his family’s sordid history, and fight to end the darkness that has plagued the Boones for generations.",
-        "title": "Chapelwaite (2021)",
-        "triler": ""
-    },
-    {
-        "category": "English",
         "director": "N/A",
         "genre": [
             "Documentary",
@@ -32820,6 +32651,175 @@
         "status": "on",
         "storyline": "Sports fisherman Cyril Chauquet and his team put themselves at danger in the hunt for wild underwater creatures.",
         "title": "Last of the Giants (2022)",
+        "triler": ""
+    },
+    {
+        "category": "English",
+        "director": "Peter Filardi, Jason Filardi",
+        "genre": [
+            "Drama",
+            "Mystery"
+        ],
+        "imdbRating": 7.52,
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
+        "premium": true,
+        "quality": "1080p",
+        "releaseDate": "2021",
+        "resolution": "1080p",
+        "seasons": [
+            {
+                "episodes": [
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/1",
+                        "duration": "--:--",
+                        "episode_title": "E1",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/1",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/2",
+                        "duration": "--:--",
+                        "episode_title": "E2",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/2",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/3",
+                        "duration": "--:--",
+                        "episode_title": "E3",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/3",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/4",
+                        "duration": "--:--",
+                        "episode_title": "E4",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/4",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/5",
+                        "duration": "--:--",
+                        "episode_title": "E5",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/5",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/6",
+                        "duration": "--:--",
+                        "episode_title": "E6",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/6",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/7",
+                        "duration": "--:--",
+                        "episode_title": "E7",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/7",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/8",
+                        "duration": "--:--",
+                        "episode_title": "E8",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/8",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/9",
+                        "duration": "--:--",
+                        "episode_title": "E9",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/9",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/10",
+                        "duration": "--:--",
+                        "episode_title": "E10",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7Oix3Zkhg3ftRxmLmyDBJc9ycp.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6433394675c83d7fdb5fd68d/1/10",
+                        "view": 0
+                    }
+                ],
+                "season_title": "Season 1"
+            }
+        ],
+        "sliderStatus": "off",
+        "sliderUrl": "",
+        "status": "on",
+        "storyline": "In the 1850s, Captain Charles Boone relocates his family of three children to his ancestral home in the small, seemingly sleepy town of Preacher’s Corners, Maine after his wife dies at sea. Charles will soon have to confront the secrets of his family’s sordid history, and fight to end the darkness that has plagued the Boones for generations.",
+        "title": "Chapelwaite (2021)",
         "triler": ""
     },
     {
@@ -36361,6 +36361,132 @@
         "category": "English",
         "director": "N/A",
         "genre": [
+            "Reality"
+        ],
+        "imdbRating": 7.42,
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://m.media-amazon.com/images/M/MV5BOTJkOTI3NWQtODRmNC00ZmQ0LTlkNDgtMmNmYmVkNGYxMTFhXkEyXkFqcGdeQXVyNDU0NzA1ODU@._V1_FMjpg_UX1000_.jpg",
+        "premium": true,
+        "quality": "720p",
+        "releaseDate": "2023",
+        "resolution": "720p",
+        "seasons": [
+            {
+                "episodes": [
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/640ffe50ff28a8c77afccb81/1/1",
+                        "duration": "--:--",
+                        "episode_title": "E1",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://m.media-amazon.com/images/M/MV5BOTJkOTI3NWQtODRmNC00ZmQ0LTlkNDgtMmNmYmVkNGYxMTFhXkEyXkFqcGdeQXVyNDU0NzA1ODU@._V1_FMjpg_UX1000_.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/640ffe50ff28a8c77afccb81/1/1",
+                        "view": 0
+                    }
+                ],
+                "season_title": "Season 1"
+            }
+        ],
+        "sliderStatus": "off",
+        "sliderUrl": "",
+        "status": "on",
+        "storyline": "Aspiring entrepreneurs from India pitch their business models to a panel of investors and persuade them to invest money in their idea.",
+        "title": "The Oscars The 95th Annual Academy Awards | SE1EP1 | The Oscars The 95th Annual Academy Awards (2023)",
+        "triler": ""
+    },
+    {
+        "category": "English",
+        "director": "N/A",
+        "genre": [
+            "Unknown"
+        ],
+        "imdbRating": 9.7,
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zTRzt6Ki6R1z7vFJyu36JM77iPc.jpg",
+        "premium": false,
+        "quality": "1080p",
+        "releaseDate": "2023",
+        "resolution": "1080p",
+        "seasons": [
+            {
+                "episodes": [
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64101f4055a71bf6530f78fc/1/1",
+                        "duration": "--:--",
+                        "episode_title": "E1",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zTRzt6Ki6R1z7vFJyu36JM77iPc.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64101f4055a71bf6530f78fc/1/1",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64101f4055a71bf6530f78fc/1/2",
+                        "duration": "--:--",
+                        "episode_title": "E2",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zTRzt6Ki6R1z7vFJyu36JM77iPc.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64101f4055a71bf6530f78fc/1/2",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64101f4055a71bf6530f78fc/1/3",
+                        "duration": "--:--",
+                        "episode_title": "E3",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zTRzt6Ki6R1z7vFJyu36JM77iPc.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64101f4055a71bf6530f78fc/1/3",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64101f4055a71bf6530f78fc/1/4",
+                        "duration": "--:--",
+                        "episode_title": "E4",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zTRzt6Ki6R1z7vFJyu36JM77iPc.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64101f4055a71bf6530f78fc/1/4",
+                        "view": 0
+                    }
+                ],
+                "season_title": "Season 1"
+            }
+        ],
+        "sliderStatus": "off",
+        "sliderUrl": "",
+        "status": "on",
+        "storyline": "Nikki Bella, a WWE Superstar, and, Artem Chingvintsev \"Dancing with the Stars\" champion, share all of their special moments of the ultimate decision to get married in the city of lights on their four-part special event.",
+        "title": "Nikki Bella Says I Do (2023)",
+        "triler": ""
+    },
+    {
+        "category": "English",
+        "director": "N/A",
+        "genre": [
             "War & Politics",
             "Drama"
         ],
@@ -36524,132 +36650,6 @@
         "status": "on",
         "storyline": "An inexperienced U-boat crew has to survive a secret mission and a young German woman is torn between loyalty for her home country and the French resistance in the WWII drama.",
         "title": "Das Boot (2018)",
-        "triler": ""
-    },
-    {
-        "category": "English",
-        "director": "N/A",
-        "genre": [
-            "Unknown"
-        ],
-        "imdbRating": 9.7,
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zTRzt6Ki6R1z7vFJyu36JM77iPc.jpg",
-        "premium": false,
-        "quality": "1080p",
-        "releaseDate": "2023",
-        "resolution": "1080p",
-        "seasons": [
-            {
-                "episodes": [
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64101f4055a71bf6530f78fc/1/1",
-                        "duration": "--:--",
-                        "episode_title": "E1",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zTRzt6Ki6R1z7vFJyu36JM77iPc.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64101f4055a71bf6530f78fc/1/1",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64101f4055a71bf6530f78fc/1/2",
-                        "duration": "--:--",
-                        "episode_title": "E2",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zTRzt6Ki6R1z7vFJyu36JM77iPc.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64101f4055a71bf6530f78fc/1/2",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64101f4055a71bf6530f78fc/1/3",
-                        "duration": "--:--",
-                        "episode_title": "E3",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zTRzt6Ki6R1z7vFJyu36JM77iPc.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64101f4055a71bf6530f78fc/1/3",
-                        "view": 0
-                    },
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/64101f4055a71bf6530f78fc/1/4",
-                        "duration": "--:--",
-                        "episode_title": "E4",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zTRzt6Ki6R1z7vFJyu36JM77iPc.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/64101f4055a71bf6530f78fc/1/4",
-                        "view": 0
-                    }
-                ],
-                "season_title": "Season 1"
-            }
-        ],
-        "sliderStatus": "off",
-        "sliderUrl": "",
-        "status": "on",
-        "storyline": "Nikki Bella, a WWE Superstar, and, Artem Chingvintsev \"Dancing with the Stars\" champion, share all of their special moments of the ultimate decision to get married in the city of lights on their four-part special event.",
-        "title": "Nikki Bella Says I Do (2023)",
-        "triler": ""
-    },
-    {
-        "category": "English",
-        "director": "N/A",
-        "genre": [
-            "Reality"
-        ],
-        "imdbRating": 7.42,
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://m.media-amazon.com/images/M/MV5BOTJkOTI3NWQtODRmNC00ZmQ0LTlkNDgtMmNmYmVkNGYxMTFhXkEyXkFqcGdeQXVyNDU0NzA1ODU@._V1_FMjpg_UX1000_.jpg",
-        "premium": true,
-        "quality": "720p",
-        "releaseDate": "2023",
-        "resolution": "720p",
-        "seasons": [
-            {
-                "episodes": [
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/640ffe50ff28a8c77afccb81/1/1",
-                        "duration": "--:--",
-                        "episode_title": "E1",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://m.media-amazon.com/images/M/MV5BOTJkOTI3NWQtODRmNC00ZmQ0LTlkNDgtMmNmYmVkNGYxMTFhXkEyXkFqcGdeQXVyNDU0NzA1ODU@._V1_FMjpg_UX1000_.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/640ffe50ff28a8c77afccb81/1/1",
-                        "view": 0
-                    }
-                ],
-                "season_title": "Season 1"
-            }
-        ],
-        "sliderStatus": "off",
-        "sliderUrl": "",
-        "status": "on",
-        "storyline": "Aspiring entrepreneurs from India pitch their business models to a panel of investors and persuade them to invest money in their idea.",
-        "title": "The Oscars The 95th Annual Academy Awards | SE1EP1 | The Oscars The 95th Annual Academy Awards (2023)",
         "triler": ""
     },
     {

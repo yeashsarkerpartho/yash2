@@ -211,6 +211,76 @@
                         "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vqwEyADZfeYH6jnolnE2V4qYv8X.jpg",
                         "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6b006b98f554724658332820/1/14",
                         "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6b006b98f554724658332820/1/15",
+                        "duration": "--:--",
+                        "episode_title": "E15",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vqwEyADZfeYH6jnolnE2V4qYv8X.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6b006b98f554724658332820/1/15",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6b006b98f554724658332820/1/16",
+                        "duration": "--:--",
+                        "episode_title": "E16",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vqwEyADZfeYH6jnolnE2V4qYv8X.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6b006b98f554724658332820/1/16",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6b006b98f554724658332820/1/17",
+                        "duration": "--:--",
+                        "episode_title": "E17",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vqwEyADZfeYH6jnolnE2V4qYv8X.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6b006b98f554724658332820/1/17",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6b006b98f554724658332820/1/18",
+                        "duration": "--:--",
+                        "episode_title": "E18",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vqwEyADZfeYH6jnolnE2V4qYv8X.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6b006b98f554724658332820/1/18",
+                        "view": 0
+                    },
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/6b006b98f554724658332820/1/19",
+                        "duration": "--:--",
+                        "episode_title": "E19",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vqwEyADZfeYH6jnolnE2V4qYv8X.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/6b006b98f554724658332820/1/19",
+                        "view": 0
                     }
                 ],
                 "season_title": "Season 1"
@@ -4368,50 +4438,6 @@
         "category": "Zee5",
         "director": "N/A",
         "genre": [
-            "Drama",
-            "Crime",
-            "Mystery"
-        ],
-        "imdbRating": 10.0,
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/piTBePrCTFMyj9xP69UIolXNjQr.jpg",
-        "premium": true,
-        "quality": "720p",
-        "releaseDate": "2018",
-        "resolution": "720p",
-        "seasons": [
-            {
-                "episodes": [
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/685569d48edb3a5fbbbb1b80/1/1",
-                        "duration": "--:--",
-                        "episode_title": "E1",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/piTBePrCTFMyj9xP69UIolXNjQr.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/685569d48edb3a5fbbbb1b80/1/1",
-                        "view": 0
-                    }
-                ],
-                "season_title": "Season 1"
-            }
-        ],
-        "sliderStatus": "off",
-        "sliderUrl": "",
-        "status": "on",
-        "storyline": "The series traces the story of a cop hunting down a kidnapped girl that leads him to unravel a prostitution ring. He was given a timeline to find the girl and with each step in his journey that he wastes not finding the girl, he would be closer to his death.",
-        "title": "Alarm | SE1EP1 | S01 (2018)",
-        "triler": ""
-    },
-    {
-        "category": "Zee5",
-        "director": "N/A",
-        "genre": [
             "Drama"
         ],
         "imdbRating": 0.0,
@@ -4532,6 +4558,50 @@
         "status": "on",
         "storyline": "The Khatu family's yearly visit to their ancestral mansion takes a sinister turn with a series of deaths. With conflict and suspense rising around the mansion's fate, will the family survive the stay?",
         "title": "Andhar Maya (2025)",
+        "triler": ""
+    },
+    {
+        "category": "Zee5",
+        "director": "N/A",
+        "genre": [
+            "Drama",
+            "Crime",
+            "Mystery"
+        ],
+        "imdbRating": 10.0,
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/piTBePrCTFMyj9xP69UIolXNjQr.jpg",
+        "premium": true,
+        "quality": "720p",
+        "releaseDate": "2018",
+        "resolution": "720p",
+        "seasons": [
+            {
+                "episodes": [
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/685569d48edb3a5fbbbb1b80/1/1",
+                        "duration": "--:--",
+                        "episode_title": "E1",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/piTBePrCTFMyj9xP69UIolXNjQr.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/685569d48edb3a5fbbbb1b80/1/1",
+                        "view": 0
+                    }
+                ],
+                "season_title": "Season 1"
+            }
+        ],
+        "sliderStatus": "off",
+        "sliderUrl": "",
+        "status": "on",
+        "storyline": "The series traces the story of a cop hunting down a kidnapped girl that leads him to unravel a prostitution ring. He was given a timeline to find the girl and with each step in his journey that he wastes not finding the girl, he would be closer to his death.",
+        "title": "Alarm | SE1EP1 | S01 (2018)",
         "triler": ""
     },
     {

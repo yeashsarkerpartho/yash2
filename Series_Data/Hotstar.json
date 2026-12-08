@@ -7497,6 +7497,49 @@
         "category": "Hotstar",
         "director": "N/A",
         "genre": [
+            "Drama",
+            "Mystery"
+        ],
+        "imdbRating": 0.0,
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aCpEktlupJJk9pWNxJDwVqPTejX.jpg",
+        "premium": true,
+        "quality": "HD",
+        "releaseDate": "2024",
+        "resolution": "1080p",
+        "seasons": [
+            {
+                "episodes": [
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/67556273a6f679272b2d88cf/1/1",
+                        "duration": "--:--",
+                        "episode_title": "E1",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aCpEktlupJJk9pWNxJDwVqPTejX.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/67556273a6f679272b2d88cf/1/1",
+                        "view": 0
+                    }
+                ],
+                "season_title": "Season 1"
+            }
+        ],
+        "sliderStatus": "off",
+        "sliderUrl": "",
+        "status": "on",
+        "storyline": "Shanmugam does not spare the rod and spoil his children. But despite his strict nature, they go on a joyride on his bike and get lost. What will he do now?",
+        "title": "Parachute | SE1EP1 | S01 (2024)",
+        "triler": ""
+    },
+    {
+        "category": "Hotstar",
+        "director": "N/A",
+        "genre": [
             "Action & Adventure"
         ],
         "imdbRating": 4.0,
@@ -7733,49 +7776,6 @@
     },
     {
         "category": "Hotstar",
-        "director": "N/A",
-        "genre": [
-            "Drama",
-            "Mystery"
-        ],
-        "imdbRating": 0.0,
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aCpEktlupJJk9pWNxJDwVqPTejX.jpg",
-        "premium": true,
-        "quality": "HD",
-        "releaseDate": "2024",
-        "resolution": "1080p",
-        "seasons": [
-            {
-                "episodes": [
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/67556273a6f679272b2d88cf/1/1",
-                        "duration": "--:--",
-                        "episode_title": "E1",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aCpEktlupJJk9pWNxJDwVqPTejX.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/67556273a6f679272b2d88cf/1/1",
-                        "view": 0
-                    }
-                ],
-                "season_title": "Season 1"
-            }
-        ],
-        "sliderStatus": "off",
-        "sliderUrl": "",
-        "status": "on",
-        "storyline": "Shanmugam does not spare the rod and spoil his children. But despite his strict nature, they go on a joyride on his bike and get lost. What will he do now?",
-        "title": "Parachute | SE1EP1 | S01 (2024)",
-        "triler": ""
-    },
-    {
-        "category": "Hotstar",
         "director": "Nithin Renji Panicker",
         "genre": [
             "Comedy",
@@ -7862,48 +7862,6 @@
     },
     {
         "category": "Hotstar",
-        "director": "Mike Kelley",
-        "genre": [
-            "Drama"
-        ],
-        "imdbRating": 2.0,
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/p8QKjpqab0ln7ZHymuCXFfrhM1F.jpg",
-        "premium": true,
-        "quality": "HD",
-        "releaseDate": "2024",
-        "resolution": "1080p",
-        "seasons": [
-            {
-                "episodes": [
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/675562251569602e7020fb1e/1/1",
-                        "duration": "--:--",
-                        "episode_title": "E1",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/p8QKjpqab0ln7ZHymuCXFfrhM1F.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/675562251569602e7020fb1e/1/1",
-                        "view": 0
-                    }
-                ],
-                "season_title": "Season 1"
-            }
-        ],
-        "sliderStatus": "off",
-        "sliderUrl": "",
-        "status": "on",
-        "storyline": "What goes around, comes around? Let Karma come calling, she will handle it.",
-        "title": "Karmma Calling | SE1EP1 | S01 (2024)",
-        "triler": ""
-    },
-    {
-        "category": "Hotstar",
         "director": "Aarushi Nishank",
         "genre": [
             "Comedy"
@@ -7942,6 +7900,48 @@
         "status": "on",
         "storyline": "﻿Siblings turn rivals when they are put on an inheritance race by reviving a down-in-the-dumps hotel in the hills. Who will emerge victorious?",
         "title": "Life Hill Gayi | SE1EP1 | S01 (2024)",
+        "triler": ""
+    },
+    {
+        "category": "Hotstar",
+        "director": "Mike Kelley",
+        "genre": [
+            "Drama"
+        ],
+        "imdbRating": 2.0,
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/p8QKjpqab0ln7ZHymuCXFfrhM1F.jpg",
+        "premium": true,
+        "quality": "HD",
+        "releaseDate": "2024",
+        "resolution": "1080p",
+        "seasons": [
+            {
+                "episodes": [
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/675562251569602e7020fb1e/1/1",
+                        "duration": "--:--",
+                        "episode_title": "E1",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/p8QKjpqab0ln7ZHymuCXFfrhM1F.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/675562251569602e7020fb1e/1/1",
+                        "view": 0
+                    }
+                ],
+                "season_title": "Season 1"
+            }
+        ],
+        "sliderStatus": "off",
+        "sliderUrl": "",
+        "status": "on",
+        "storyline": "What goes around, comes around? Let Karma come calling, she will handle it.",
+        "title": "Karmma Calling | SE1EP1 | S01 (2024)",
         "triler": ""
     },
     {

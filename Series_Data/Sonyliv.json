@@ -2398,6 +2398,48 @@
         "category": "Sonyliv",
         "director": "N/A",
         "genre": [
+            "Drama"
+        ],
+        "imdbRating": 0.0,
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3sq5twSrJQzVNTXCQGHQGDoQFBG.jpg",
+        "premium": true,
+        "quality": "HD",
+        "releaseDate": "2024",
+        "resolution": "1080p",
+        "seasons": [
+            {
+                "episodes": [
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/67535a15f1df135d5ee37c15/1/1",
+                        "duration": "--:--",
+                        "episode_title": "E1",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3sq5twSrJQzVNTXCQGHQGDoQFBG.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/67535a15f1df135d5ee37c15/1/1",
+                        "view": 0
+                    }
+                ],
+                "season_title": "Season 1"
+            }
+        ],
+        "sliderStatus": "off",
+        "sliderUrl": "",
+        "status": "on",
+        "storyline": "Balu, Ravi and Meenakshi, three employees at an IT company, are desperate to be 'benched', each for their own personal reasons. However, when confronted by their flaws, can each of them learn to overcome their issues and grow? 'Bench Life' stars Dr. Rajendra Prasad, Vaibhav, Charan Peri, Ritika Singh, Aakanksha Singh, Nayan Sarika, Venkatesh Kakumanu and Tanikella Bharani.",
+        "title": "Bench Life | SE1EP1 | S01 (2024)",
+        "triler": ""
+    },
+    {
+        "category": "Sonyliv",
+        "director": "N/A",
+        "genre": [
             "Drama",
             "Mystery",
             "Crime"
@@ -2436,48 +2478,6 @@
         "status": "on",
         "storyline": "An enigmatic woman's arrival in a seemingly idyllic housing estate in Goa threatens to expose the residents' darkest secrets. As they clamour to unravel her mysteries, all their lies and hidden identities begin destroying them, culminating in absolute horror. Neha Sharma, Amruta Khanvilkar, Sharib Hashmi, Chandan Roy Sanyal, Shruti Seth, Sushant Divgikar and Purab Kohli star in the crime-thriller of a 36-day journey to the fateful moment that upends the lives of Goa’s Casa De Magnolia residents.",
         "title": "36 Days | SE1EP1 | S01 (2024)",
-        "triler": ""
-    },
-    {
-        "category": "Sonyliv",
-        "director": "N/A",
-        "genre": [
-            "Drama"
-        ],
-        "imdbRating": 0.0,
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3sq5twSrJQzVNTXCQGHQGDoQFBG.jpg",
-        "premium": true,
-        "quality": "HD",
-        "releaseDate": "2024",
-        "resolution": "1080p",
-        "seasons": [
-            {
-                "episodes": [
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/67535a15f1df135d5ee37c15/1/1",
-                        "duration": "--:--",
-                        "episode_title": "E1",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3sq5twSrJQzVNTXCQGHQGDoQFBG.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/67535a15f1df135d5ee37c15/1/1",
-                        "view": 0
-                    }
-                ],
-                "season_title": "Season 1"
-            }
-        ],
-        "sliderStatus": "off",
-        "sliderUrl": "",
-        "status": "on",
-        "storyline": "Balu, Ravi and Meenakshi, three employees at an IT company, are desperate to be 'benched', each for their own personal reasons. However, when confronted by their flaws, can each of them learn to overcome their issues and grow? 'Bench Life' stars Dr. Rajendra Prasad, Vaibhav, Charan Peri, Ritika Singh, Aakanksha Singh, Nayan Sarika, Venkatesh Kakumanu and Tanikella Bharani.",
-        "title": "Bench Life | SE1EP1 | S01 (2024)",
         "triler": ""
     },
     {
@@ -2695,49 +2695,6 @@
     },
     {
         "category": "Sonyliv",
-        "director": "Khyati Anand-Puthran",
-        "genre": [
-            "Comedy",
-            "Drama"
-        ],
-        "imdbRating": 0.0,
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/juIV2AiEshBETv0aAd8AlCuarmY.jpg",
-        "premium": true,
-        "quality": "HD",
-        "releaseDate": "2024",
-        "resolution": "1080p",
-        "seasons": [
-            {
-                "episodes": [
-                    {
-                        "downStatus": "off",
-                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/675356c1a8919c414d64b171/1/1",
-                        "duration": "--:--",
-                        "episode_title": "E1",
-                        "headers": {
-                            "Referer": "https://m.mymoviebazar.net/",
-                            "Origin": "",
-                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-                        },
-                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/juIV2AiEshBETv0aAd8AlCuarmY.jpg",
-                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/675356c1a8919c414d64b171/1/1",
-                        "view": 0
-                    }
-                ],
-                "season_title": "Season 1"
-            }
-        ],
-        "sliderStatus": "off",
-        "sliderUrl": "",
-        "status": "on",
-        "storyline": "Shows the unpredictable lives of three besties- Radhika, Avinash and Suman, as they embark on the wildest adventure of all: raising kids.",
-        "title": "Raat Jawaan Hai | SE1EP1 | S01 (2024)",
-        "triler": ""
-    },
-    {
-        "category": "Sonyliv",
         "director": "Swapnaneel Jayakar, Dilip Jha",
         "genre": [
             "Drama"
@@ -2888,6 +2845,49 @@
         "status": "on",
         "storyline": "A young Murli Sharma relocates to Patna from Ratlam with his family after his father transfers there. While he struggles with disconnect and isolation from his peers, he encounters Nandini and their blossoming friendship turns into love for Murli. Will Nandini reciprocate his feelings?",
         "title": "Pehla Pyaar - Less Than 1% Chance-E02 (2024)",
+        "triler": ""
+    },
+    {
+        "category": "Sonyliv",
+        "director": "Khyati Anand-Puthran",
+        "genre": [
+            "Comedy",
+            "Drama"
+        ],
+        "imdbRating": 0.0,
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/juIV2AiEshBETv0aAd8AlCuarmY.jpg",
+        "premium": true,
+        "quality": "HD",
+        "releaseDate": "2024",
+        "resolution": "1080p",
+        "seasons": [
+            {
+                "episodes": [
+                    {
+                        "downStatus": "off",
+                        "downUrl": "https://m.mymoviebazar.net/api/series/watch/675356c1a8919c414d64b171/1/1",
+                        "duration": "--:--",
+                        "episode_title": "E1",
+                        "headers": {
+                            "Referer": "https://m.mymoviebazar.net/",
+                            "Origin": "",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+                        },
+                        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/juIV2AiEshBETv0aAd8AlCuarmY.jpg",
+                        "streamUrl": "https://m.mymoviebazar.net/api/series/watch/675356c1a8919c414d64b171/1/1",
+                        "view": 0
+                    }
+                ],
+                "season_title": "Season 1"
+            }
+        ],
+        "sliderStatus": "off",
+        "sliderUrl": "",
+        "status": "on",
+        "storyline": "Shows the unpredictable lives of three besties- Radhika, Avinash and Suman, as they embark on the wildest adventure of all: raising kids.",
+        "title": "Raat Jawaan Hai | SE1EP1 | S01 (2024)",
         "triler": ""
     },
     {
